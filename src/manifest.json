@@ -1,0 +1,26 @@
+{
+    "name": "道友请留步模拟器",
+    "appid": "",
+    "description": "道友请留步 - AIGC 修仙模拟器",
+    "versionName": "1.0.0",
+    "versionCode": "100",
+    "transformPx": false,
+    "app-plus": {
+        "distribute": {
+            "android": {
+                "permissions": []
+            },
+            "ios": {},
+            "sdkConfigs": {}
+        }
+    },
+    "quickapp": {},
+    "mp-weixin": {
+        "appid": "wx_YOUR_APPID_HERE",
+        "setting": {
+            "urlCheck": false
+        },
+        "usingComponents": true
+    },
+    "vueVersion": "3"
+}

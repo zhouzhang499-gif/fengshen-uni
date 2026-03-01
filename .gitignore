@@ -1,0 +1,47 @@
+# Node & Uni-app
+node_modules/
+dist/
+dist/build/
+dist/dev/
+.hbuilderx/
+unpackage/
+.game-maintainer/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+.env.*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Data
+.DS_Store
+Thumbs.db
+
+# Logs and Packaging
+*.log
+*.zip
+*.spec
+build/
+release/
+frontend_log*.txt
+
+# AI agent caches
+.gemini/
+everything-claude-code-main/

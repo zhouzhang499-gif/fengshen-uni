@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>方案三：天道视界 (Heaven's Mandala)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #050a12;
+            color: #a1b0c0;
+        }
+
+        .hud-top {
+            background: linear-gradient(180deg, rgba(8, 20, 35, 0.9), transparent);
+            border-bottom: 1px solid rgba(14, 165, 233, 0.2);
+            box-shadow: 0 4px 20px rgba(14, 165, 233, 0.1);
+        }
+
+        .mandala-bg {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: 100vw;
+            height: 100vw;
+            max-width: 600px;
+            max-height: 600px;
+            transform: translate(-50%, -50%);
+            border: 1px dashed rgba(14, 165, 233, 0.15);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+            animation: rotate-slow 60s linear infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mandala-inner {
+            width: 70%;
+            height: 70%;
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            border-radius: 50%;
+            animation: rotate-slow-reverse 40s linear infinite;
+            box-shadow: inset 0 0 40px rgba(14, 165, 233, 0.05);
+        }
+
+        @keyframes rotate-slow {
+            0% {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+        }
+
+        @keyframes rotate-slow-reverse {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(-360deg);
+            }
+        }
+
+        .glass-panel {
+            background: rgba(10, 25, 40, 0.6);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(14, 165, 233, 0.3);
+            border-radius: 8px;
+            box-shadow: inset 0 0 10px rgba(14, 165, 233, 0.1);
+        }
+
+        .rune-btn {
+            background: transparent;
+            border: none;
+            color: #0ea5e9;
+            font-weight: bold;
+            position: relative;
+            z-index: 10;
+            padding: 12px;
+            cursor: pointer;
+        }
+
+        .rune-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            border: 1px solid rgba(14, 165, 233, 0.5);
+            border-radius: 50%;
+            transition: all 0.3s;
+            z-index: -1;
+        }
+
+        .rune-btn:hover::before {
+            background: rgba(14, 165, 233, 0.2);
+            box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col max-w-lg mx-auto leading-loose tracking-wide overflow-x-hidden relative">
+
+    <!-- Mandala Background Rings -->
+    <div class="mandala-bg">
+        <div class="mandala-inner relative">
+            <!-- Example Runes -->
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 text-xs text-[#0ea5e9]/40">乾</div>
+            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 text-xs text-[#0ea5e9]/40">坤</div>
+            <div class="absolute top-1/2 -left-3 -translate-y-1/2 text-xs text-[#0ea5e9]/40">离</div>
+            <div class="absolute top-1/2 -right-3 -translate-y-1/2 text-xs text-[#0ea5e9]/40">坎</div>
+        </div>
+    </div>
+
+    <!-- HUD -->
+    <div class="hud-top fixed top-0 w-full max-w-lg px-4 py-3 z-50 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <div
+                class="w-10 h-10 rounded-full bg-gradient-to-br from-[#0ea5e9] to-[#0369a1] flex items-center justify-center font-bold text-white shadow-[0_0_15px_rgba(14,165,233,0.6)]">
+                金
+            </div>
+            <div>
+                <div class="text-[#f8fafc] font-bold tracking-widest text-sm">李明天</div>
+                <div class="text-[10px] text-[#38bdf8]">帝辛1年 | 寿: 100</div>
+            </div>
+        </div>
+        <!-- Simple Radar Chart Mock -->
+        <div
+            class="w-10 h-10 rounded-full border border-[#0ea5e9]/40 flex items-center justify-center relative opacity-80">
+            <div class="absolute w-6 h-6 bg-[#0ea5e9]/20 transform rotate-45"></div>
+        </div>
+    </div>
+
+    <!-- 叙事区 -->
+    <div class="flex-1 px-4 pt-24 pb-8 space-y-6 text-[#cbd5e1] text-sm relative z-10">
+        <div class="glass-panel p-4">
+            天地玄黄，宇宙洪荒。<br>
+            你缓缓睁开双眼，四周幽暗深邃。这是一片古朴的竹林，空气中弥漫着淡淡的泥土腥气与不知名的药香。偶尔闪过的灵气微光，在这漆黑的夜里显得格外刺眼。
+        </div>
+
+        <div class="glass-panel p-4 outline outline-1 outline-offset-[-2px] outline-[#0ea5e9]/30">
+            你低头看了看自己的双手，骨干微弱，灵脉未通。"我穿越了？还是来到了封神大劫之中？"
+        </div>
+
+        <div class="text-[#38bdf8] font-bold text-center text-xs tracking-[0.2em] my-4">
+            [ 系统阵纹波动: 获得 破旧的竹简 x1 ]
+        </div>
+
+        <div class="glass-panel p-4">
+            突然，前方密林深处传来一阵野兽的低吼，伴随着树叶被粗暴踩碎的喀嚓声，一双血红的眼睛正死死盯着你。
+        </div>
+    </div>
+
+    <!-- 底部操作区 -->
+    <div class="fixed bottom-6 w-full max-w-lg flex justify-around items-center px-4 z-50">
+        <button class="rune-btn">迎敌</button>
+        <button class="rune-btn" style="width:60px;height:60px;font-size:16px;">法牍</button>
+        <button class="rune-btn">逃离</button>
+    </div>
+
+</body>
+
+</html>

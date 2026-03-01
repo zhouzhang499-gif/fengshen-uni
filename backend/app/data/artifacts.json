@@ -1,0 +1,82 @@
+{
+    "盘古幡": {
+        "rarity": "UR",
+        "type": "法宝",
+        "effect": {
+            "combat": 999,
+            "trait": "破灭"
+        }
+    },
+    "太极图": {
+        "rarity": "UR",
+        "type": "法宝",
+        "effect": {
+            "physique": 500,
+            "trait": "化解"
+        }
+    },
+    "诛仙剑": {
+        "rarity": "UR",
+        "type": "法宝",
+        "effect": {
+            "combat": 500,
+            "trait": "绝杀"
+        }
+    },
+    "七宝妙树": {
+        "rarity": "UR",
+        "type": "法宝",
+        "effect": {
+            "defense": 999,
+            "trait": "无物不刷"
+        }
+    },
+    "金蛟剪": {
+        "rarity": "SSR",
+        "type": "法宝",
+        "effect": {
+            "combat": 150,
+            "trait": "剪断"
+        }
+    },
+    "混元金斗": {
+        "rarity": "SSR",
+        "type": "法宝",
+        "effect": {
+            "combat": 100,
+            "trait": "削籍"
+        }
+    },
+    "番天印": {
+        "rarity": "SSR",
+        "type": "法宝",
+        "effect": {
+            "combat": 200,
+            "trait": "击晕"
+        }
+    },
+    "落宝金钱": {
+        "rarity": "SSR",
+        "type": "法宝",
+        "effect": {
+            "luck": 100,
+            "trait": "落宝"
+        }
+    },
+    "五色神光": {
+        "rarity": "SSR",
+        "type": "神通",
+        "effect": {
+            "defense": 0,
+            "trait": "缴械"
+        }
+    },
+    "斩仙飞刀": {
+        "rarity": "SSR",
+        "type": "法宝",
+        "effect": {
+            "combat": 300,
+            "trait": "定杀"
+        }
+    }
+}

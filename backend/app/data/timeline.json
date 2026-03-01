@@ -1,0 +1,48 @@
+{
+    "7": [
+        {
+            "event": "苏护反商",
+            "desc": "冀州侯苏护题反诗，纣王大怒。",
+            "location": "冀州",
+            "condition": null
+        }
+    ],
+    "12": [
+        {
+            "event": "哪吒闹海",
+            "desc": "陈塘关震动，三太子抽龙筋。",
+            "location": "陈塘关",
+            "condition": null
+        },
+        {
+            "event": "龙族联姻",
+            "desc": "陈塘关与东海结亲，哪吒性情大变。",
+            "location": "陈塘关",
+            "condition": "saved_ao_bing"
+        }
+    ],
+    "20": [
+        {
+            "event": "姜子牙下山",
+            "desc": "封神榜出世，姜尚入世。",
+            "location": "昆仑山",
+            "condition": null
+        }
+    ],
+    "30": [
+        {
+            "event": "武王伐纣",
+            "desc": "西岐起兵，会盟孟津。",
+            "location": "牧野",
+            "condition": null
+        }
+    ],
+    "35": [
+        {
+            "event": "万仙阵",
+            "desc": "截教倾巢而出，决战时刻。",
+            "location": "潼关",
+            "condition": null
+        }
+    ]
+}

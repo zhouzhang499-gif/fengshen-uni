@@ -1,0 +1,34 @@
+[
+    {
+        "name": "凡人",
+        "lifespan_bonus": 0
+    },
+    {
+        "name": "炼气期",
+        "lifespan_bonus": 50
+    },
+    {
+        "name": "筑基期",
+        "lifespan_bonus": 100
+    },
+    {
+        "name": "金丹期",
+        "lifespan_bonus": 200
+    },
+    {
+        "name": "元婴期",
+        "lifespan_bonus": 500
+    },
+    {
+        "name": "化神期",
+        "lifespan_bonus": 1000
+    },
+    {
+        "name": "渡劫期",
+        "lifespan_bonus": 2000
+    },
+    {
+        "name": "大乘期",
+        "lifespan_bonus": 5000
+    }
+]
